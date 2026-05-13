@@ -1,0 +1,23 @@
+{
+    "name": "Trigger App",
+    "short_name": "Trigger",
+    "start_url": "https://b5d6-2a10-3781-34f2-1-d121-5db3-291b-eb49.ngrok-free.app/",
+    "scope": "https://b5d6-2a10-3781-34f2-1-d121-5db3-291b-eb49.ngrok-free.app/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#ffffff",
+    "icons": [
+        {
+            "src": "/static/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/static/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
